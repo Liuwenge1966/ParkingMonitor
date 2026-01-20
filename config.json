@@ -1,0 +1,16 @@
+{
+    "parking_threshold": 3.0,
+    "timeout_threshold": 40,        
+    "stationary_threshold": 10,
+    "confidence_threshold": 0.5,
+    "iou_threshold": 0.3,
+    "output_dir": "output",
+    "save_snapshots": true,
+    "alert_interval": 300,
+    "parking_zones": [
+         [[100, 50], [400, 50], [400, 0], [100, 0]]
+    ],
+    "no_parking_zones": [
+        [[100, 360], [400, 360], [400, 0], [100, 0]]
+    ]
+}
